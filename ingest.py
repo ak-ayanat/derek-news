@@ -68,7 +68,7 @@ def main():
         print(f"=== Проверяю: {source_name} ===")
         feed = feedparser.parse(feed_url)
 
-        for entry in feed.entries[:3]:
+        for entry in feed.entries[:7]:
             link = entry.get("link", "")
             raw_title = entry.get("title", "")
             raw_summary = entry.get("summary", entry.get("description", ""))
