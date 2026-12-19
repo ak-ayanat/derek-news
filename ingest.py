@@ -22,6 +22,8 @@ RSS_FEEDS = {
     "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "The Guardian World": "https://www.theguardian.com/world/rss",
     "Reuters World": "https://news.google.com/rss/search?q=site:reuters.com/world+when:24h&hl=en-US&gl=US&ceid=US:en",
+    "TechCrunch": "https://techcrunch.com/feed/",
+    "Al Jazeera": "https://www.aljazeera.com/xml/rss/all.xml",
 }
 
 SYSTEM_PROMPT = """
